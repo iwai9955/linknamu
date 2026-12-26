@@ -7,7 +7,7 @@ export function LinkCard({ id, title }: Pick<LinkItem, "id" | "title">) {
       href={`/go/${id}`}
       target="_blank"
       rel="noopener noreferrer nofollow"
-      className="flex min-h-14 w-full items-center justify-center rounded-xl border border-border bg-card px-5 py-3 text-center font-medium transition-colors hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      className="flex min-h-16 w-full items-center justify-center rounded-3xl border border-white/70 bg-white/45 px-6 py-4 text-center font-medium shadow-glass backdrop-blur-xl transition duration-300 ease-out hover:bg-white/65 hover:shadow-glass-hover motion-safe:hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
     >
       {title}
     </a>

@@ -12,13 +12,15 @@ export function Profile({ name, bio, image }: ProfileProps) {
       <Image
         src={image}
         alt={`${name} 프로필 사진`}
-        width={240}
-        height={240}
+        width={176}
+        height={176}
         loading="eager"
-        className="size-60 rounded-full object-cover"
+        className="size-40 rounded-full border-4 border-white/80 object-cover shadow-photo sm:size-44"
       />
-      <h1 className="mt-7 text-2xl font-bold">{name}</h1>
-      <p className="mt-2 text-muted">{bio}</p>
+      <h1 className="mt-8 text-[1.75rem] leading-tight font-bold tracking-tight">{name}</h1>
+      <p className="mt-3 text-[0.9375rem] leading-relaxed font-medium text-balance break-keep text-muted">
+        {bio}
+      </p>
     </header>
   );
 }
