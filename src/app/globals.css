@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f8f6;
+  --foreground: #17201b;
+  --muted: #55625a;
+  --card: #ffffff;
+  --border: #d5ddd7;
+  --accent: #047857;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --font-sans: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #101512;
+    --foreground: #e9efeb;
+    --muted: #a0ada5;
+    --card: #19201c;
+    --border: #303a34;
+    --accent: #34d399;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
